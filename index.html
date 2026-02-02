@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LapMatch - Laptop Comparison</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <h1>LapMatch</h1>
+            <ul class="navbar">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#why-choose-us">Why Choose Us</a></li>
+                <li><a href="#comparison">Comparison</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#login">Login</a></li>
+            </ul>
+        </div>
+    </nav>
+    <header>
+        <div class="header-container">
+            <h1>Find Your Perfect Laptop with LapMatch</h1>
+            <p>Compare the best laptops in the market, all in one place.</p>
+            <a href="#comparison" class="cta-button">Start Comparing</a>
+        </div>
+    </header>
+
+    <section id="features" class="features">
+        <div class="container">
+            <div class="feature-card">
+                <h3>Best Performance</h3>
+                <p>Find laptops with top-tier performance for gaming and work.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Budget Friendly</h3>
+                <p>Explore laptops that give you the best value for your money.</p>
+            </div>
+            <div class="feature-card">
+                <h3>High Battery Life</h3>
+                <p>Compare laptops that can last all day on a single charge.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="why-choose-us" class="why-choose-us">
+        <div class="container">
+            <h2>Why Choose LapMatch?</h2>
+            <div class="why-choose-grid">
+                <div class="choose-card">
+                    <i class="fas fa-bolt"></i>
+                    <h3>Fast Comparison</h3>
+                    <p>Instantly compare specifications, reviews, and prices to find the best laptop for your needs.</p>
+                </div>
+                <div class="choose-card">
+                    <i class="fas fa-dollar-sign"></i>
+                    <h3>Best Prices</h3>
+                    <p>Get the best deals and discounts, ensuring you get top value for your money.</p>
+                </div>
+                <div class="choose-card">
+                    <i class="fas fa-star"></i>
+                    <h3>Trusted Reviews</h3>
+                    <p>We provide reviews from reliable sources, helping you make informed decisions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Compare Section -->
+    <section id="compare" class="section">
+        <h2 align="center">Compare Laptops</h2>
+        <br>
+        <div class="compare-input">
+            <input type="text" id="laptop1" placeholder="Enter Laptop 1">
+            <input type="text" id="laptop2" placeholder="Enter Laptop 2">
+            <button id="compareBtn">Compare</button>
+        </div>
+        <div id="comparisonResult"></div>
+    </section>
+
+    <!-- AI Chatbot -->
+    <div id="chatbot">
+        <h1>Search with me</h1>
+        <div id="chatbox">
+            <div id="chatlog"></div>
+            <input type="text" id="userInput" placeholder="Ask me anything about laptops..." />
+            <button id="sendBtn">Send</button>
+        </div>
+    </div>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2>What Our Users Say</h2>
+            <div class="testimonial-grid" id="testimonialCarousel">
+                <div class="testimonial-card active">
+                    <p>"LapMatch helped me find the perfect laptop for my needs at a great price!"</p>
+                    <h4>– Sarah K.</h4>
+                </div>
+                <div class="testimonial-card">
+                    <p>"The comparison tool is super easy to use and saved me hours of research."</p>
+                    <h4>– Mike L.</h4>
+                </div>
+                <div class="testimonial-card">
+                    <p>"I was able to find a budget-friendly laptop with great battery life."</p>
+                    <h4>– Emily R.</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Other sections here... -->
+
+    <!-- Login and Signup Section -->
+    <section id="auth" class="auth-section">
+        <div class="container">
+            <h2 id="authTitle">Login</h2>
+            <!-- Login Form -->
+            <form id="loginForm" action="#" method="POST">
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username" required>
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required>
+                <button type="submit" class="auth-btn">Login</button>
+                <p class="switch-link">Don't have an account? <a href="#" id="showSignup">Sign up here</a></p>
+            </form>
+            
+            <!-- Signup Form (hidden initially) -->
+            <form id="signupForm" action="#" method="POST" style="display: none;">
+                <label for="signupUsername">Username:</label>
+                <input type="text" id="signupUsername" name="signupUsername" required>
+                <label for="signupEmail">Email:</label>
+                <input type="email" id="signupEmail" name="signupEmail" required>
+                <label for="signupPassword">Password:</label>
+                <input type="password" id="signupPassword" name="signupPassword" required>
+                <button type="submit" class="auth-btn">Sign Up</button>
+                <p class="switch-link">Already have an account? <a href="#" id="showLogin">Login here</a></p>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 LapMatch. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
